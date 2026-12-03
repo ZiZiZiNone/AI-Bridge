@@ -1,6 +1,7 @@
 import { createApp } from 'vue';
 import type { Component } from 'vue';
 import { resolveWindowView } from './ui/window-registry';
+import PreviewHome from './ui/PreviewHome.vue';
 import './styles/app.css';
 
 /**
@@ -13,7 +14,8 @@ import './styles/app.css';
  */
 
 const label = new URLSearchParams(window.location.search).get('window') ?? '';
-const view: Component | undefined = resolveWindowView(label);
+const view: Component | undefined =
+  import.meta.env.DEV && label === '' ? PreviewHome : resolveWindowView(label);
 
 const mountPoint = document.getElementById('app');
 if (mountPoint === null) {

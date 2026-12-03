@@ -124,6 +124,7 @@ export default stub;
   const { renderToString } = await import('@vue/server-renderer');
 
   const cases = [
+    ['src/ui/PreviewHome.vue', '浏览器预览入口', ['AI-Bridge 界面预览', '不会保存账户', 'href="?window=preview-notification-toast"']],
     ['src/ui/tray/TrayMenu.vue', 'W1 托盘菜单', ['解锁 / 锁定', '退出']],
     ['src/ui/candidate/CandidateBar.vue', 'W2 候选条', ['Ctrl+Alt+P', 'TOTP']],
     ['src/ui/panels/LibraryPanel.vue', 'W3 库管理', ['AI-Bridge', '还没有条目']],
