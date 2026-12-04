@@ -139,7 +139,9 @@ export default stub;
     ['src/ui/wizard/PairingWizard.vue', 'W12 配对向导', ['展示本机 QR']],
     ['src/ui/wizard/RestoreWizard.vue', 'W13 恢复向导', ['过期即拒解']],
     ['src/ui/wizard/RecoveryDrillWizard.vue', 'W14 恢复演练', ['比对条目数与完整性']],
-    ['src/ui/tray/NotificationToast.vue', 'W15 通知 toast', ['备份已完成']],
+    ['src/ui/tray/NotificationToast.vue', 'W15 通知示例', [
+      '没有发送系统通知', '没有运行备份', '备份已完成', 'href="?"', '返回界面预览',
+    ]],
   ];
 
   const failures = [];
