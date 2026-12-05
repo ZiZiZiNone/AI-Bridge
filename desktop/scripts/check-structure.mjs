@@ -277,7 +277,7 @@ check('6. 契约字段逐字段一致（contracts/*.schema.json ↔ src/types/co
 
 check('7. 依赖方向：native/ 与 bridge/ 不碰 tauri 与 ui；core 不得反向依赖 desktop', () => {
   const nativeAndBridge = walk(RUST_SRC).filter(
-    (path) => /(native|bridge)[\\/]/.test(path) && path.endsWith('.rs'),
+    (path) => /^(native|bridge)[\\/]/.test(relative(RUST_SRC, path)) && path.endsWith('.rs'),
   );
 
   for (const path of nativeAndBridge) {
