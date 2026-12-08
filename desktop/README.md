@@ -35,7 +35,7 @@ desktop/
 │  ├─ types/ui.ts             UI 五态（idle/loading/success/error/empty）
 │  ├─ hooks/useWindowControls.ts  UI 侧唯一调用窗口 API 处（关闭/隐藏/销毁/置顶）
 │  └─ ui/
-│     ├─ window-registry.ts   窗口标签 → 视图组件（13 个窗口 + 2 个预览入口）
+│     ├─ window-registry.ts   窗口标签 → 视图组件（13 个桌面窗口 + 浏览器预览入口）
 │     ├─ components/          WindowShell（标题条/关闭/置顶）、StateBlock（五态容器）
 │     ├─ tray/                W1 托盘菜单、W15 通知 toast
 │     ├─ candidate/           W2 候选条

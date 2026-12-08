@@ -1,4 +1,5 @@
 import type { Component } from 'vue';
+import PreviewHome from './PreviewHome.vue';
 import CandidateBar from './candidate/CandidateBar.vue';
 import AuditPage from './pages/AuditPage.vue';
 import BackupPage from './pages/BackupPage.vue';
@@ -46,9 +47,10 @@ export const WINDOW_VIEWS: Readonly<Record<string, Component>> = {
 /**
  * 非窗口界面（不在 WINDOW_SPECS 内）：
  * W1 托盘由 Rust 原生构建（本视图是同一份菜单清单的 UI 呈现），W15 由系统通知承载。
- * 仅在 `npm run dev` 下用 `?window=preview-*` 直接预览。
+ * 浏览器可用 `?window=preview-*` 打开；这些入口不是桌面窗口。
  */
 export const PREVIEW_VIEWS: Readonly<Record<string, Component>> = {
+  'preview-home': PreviewHome,
   'preview-tray-menu': TrayMenu, // W1 托盘菜单
   'preview-notification-toast': NotificationToast, // W15 通知 toast
 };
