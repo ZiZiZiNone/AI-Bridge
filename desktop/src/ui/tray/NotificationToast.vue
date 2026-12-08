@@ -4,7 +4,7 @@
       <h1 class="view__title">通知示例</h1>
     </header>
     <p class="view__hint">以下是示例文案。没有发送系统通知，没有运行备份，也没有更改会话。</p>
-    <a href="?">返回界面预览</a>
+    <a href="?window=preview-home">返回界面预览</a>
     <ul class="toast">
       <li v-for="item in templates" :key="item.id" class="toast__item">
         <strong class="toast__group">{{ item.group }}</strong>
